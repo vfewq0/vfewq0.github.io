@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vfewq — Composer & Sound Designer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+      font-size: 13px;
+      background-color: #008080;
+      color: #000000;
+      line-height: 1.5;
+      padding: 24px 12px;
+    }
+
+    .window {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #c0c0c0;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow: 1px 1px 0 #000000;
+      padding: 2px;
+    }
+
+    .title-bar {
+      background-color: #000080;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 4px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+
+    .content {
+      padding: 16px;
+    }
+
+    header {
+      padding-bottom: 14px;
+      border-bottom: 1px solid #808080;
+      box-shadow: 0 1px 0 #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      font-size: 11px;
+      color: #404040;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: #202020;
+    }
+
+    section {
+      padding-bottom: 14px;
+      border-bottom: 1px solid #808080;
+      box-shadow: 0 1px 0 #ffffff;
+      margin-bottom: 14px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      box-shadow: none;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 8px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .muted {
+      color: #404040;
+      font-size: 12px;
+    }
+
+    .social-list li span.label {
+      color: #404040;
+      display: inline-block;
+      min-width: 75px;
+    }
+
+    a {
+      color: #000080;
+      text-decoration: underline;
+    }
+
+    a:visited {
+      color: #800080;
+    }
+
+    a:active {
+      color: #ff0000;
+    }
+
+    /* Win95 Button */
+    .bottom-bar {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #808080;
+      box-shadow: 0 -1px 0 #ffffff;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .win95-btn {
+      font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+      font-size: 12px;
+      color: #000000;
+      background-color: #c0c0c0;
+      padding: 4px 12px;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow: 1px 1px 0 #000000;
+      cursor: pointer;
+    }
+
+    .win95-btn:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+      box-shadow: none;
+      padding: 5px 11px 3px 13px;
+    }
+
+    @media (max-width: 480px) {
+      .item-row {
+        flex-direction: column;
+        gap: 1px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span>vfewq.exe</span>
+      <span>[ _ ] [ □ ] [ X ]</span>
+    </div>
+
+    <div class="content">
+      <header>
+        <span class="tag">Composer & Sound Designer</span>
+        <h1>vfewq</h1>
+        <p class="subtitle" data-i18n="subtitle">
+          Создание НЕ оригинальной музыки, саунд-дизайн для НИЧЕГО, НИЧЕГО и НИЧЕГО
+        </p>
+      </header>
+
+      <section id="about">
+        <h2 data-i18n="about_title">о мне</h2>
+        <p data-i18n="about_p1">
+          <strong>vfewq</strong> — битмейкер, хз че
+        </p>
+        <p data-i18n="about_p2">
+          пишу песни (или биты я хз как говорить) в жанрах edm, house, acid, industrial, idm и тд.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2 data-i18n="skills_title">Направления</h2>
+        <ul>
+          <li data-i18n="skill_1"><strong>Industrial</strong> — пишу "некий" индастриал, но нет.</li>
+          <li data-i18n="skill_2"><strong>Electronic & Breakcore</strong> — вололя.</li>
+          <li data-i18n="skill_3"><strong>Sound Design</strong> — Не чет не хочу пока</li>
+        </ul>
+      </section>
+
+      <section id="works">
+        <h2 data-i18n="works_title">Избранные работы</h2>
+        <ul>
+          <li class="item-row">
+            <span>Amen Madness</span>
+            <span class="muted">Breakcore / Electronic</span>
+          </li>
+          <li class="item-row">
+            <span>hard beats [w2]</span>
+            <span class="muted">Beat / Instrumental</span>
+          </li>
+          <li class="item-row">
+            <span>verbrannt</span>
+            <span class="muted">Acid (without 303)</span>
+          </li>
+          <li class="item-row">
+            <span>Organ Base</span>
+            <span class="muted">IDM</span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2 data-i18n="contact_title">Мои соц сети:</h2>
+        <ul class="social-list">
+          <li><span class="label">discord:</span> vfewq1</li>
+          <li><span class="label">telegram:</span> <a href="https://t.me" target="_blank">@dimonixeee</a></li>
+          <li><span class="label">youtube:</span> <a href="https://youtube.com" target="_blank">@Vfewq1</a></li>
+          <li><span class="label">mail:</span> <a href="mailto:uxtidimonix@gmail.com">uxtidimonix@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <div class="bottom-bar">
+        <button class="win95-btn" id="lang-btn">Switch to English</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      ru: {
+        subtitle: "Создание НЕ оригинальной музыки, саунд-дизайн для НИЧЕГО, НИЧЕГО и НИЧЕГО",
+        about_title: "о мне",
+        about_p1: "<strong>vfewq</strong> — битмейкер, хз че",
+        about_p2: "пишу песни (или биты я хз как говорить) в жанрах edm, house, acid, industrial, idm и тд.",
+        skills_title: "Направления",
+        skill_1: "<strong>Industrial</strong> — пишу \"некий\" индастриал, но нет.",
+        skill_2: "<strong>Electronic & Breakcore</strong> — вололя.",
+        skill_3: "<strong>Sound Design</strong> — Не чет не хочу пока",
+        works_title: "Избранные работы",
+        contact_title: "Мои соц сети:",
+        btn: "Switch to English"
+      },
+      en: {
+        subtitle: "Making UNORIGINAL music, sound design for NOTHING, NOTHING and NOTHING",
+        about_title: "about me",
+        about_p1: "<strong>vfewq</strong> — beatmaker, idk what else",
+        about_p2: "making songs (or beats, idk what to call it) in genres like edm, house, acid, industrial, idm, etc.",
+        skills_title: "Directions",
+        skill_1: "<strong>Industrial</strong> — making \"some kind\" of industrial, actually no.",
+        skill_2: "<strong>Electronic & Breakcore</strong> — vololya.",
+        skill_3: "<strong>Sound Design</strong> — Nah, don't feel like it yet",
+        works_title: "Selected Works",
+        contact_title: "My socials:",
+        btn: "Переключить на русский"
+      }
+    };
+
+    let currentLang = "ru";
+    const langBtn = document.getElementById("lang-btn");
+
+    langBtn.addEventListener("click", () => {
+      currentLang = currentLang === "ru" ? "en" : "ru";
+      document.documentElement.lang = currentLang;
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[currentLang][key]) {
+          el.innerHTML = translations[currentLang][key];
+        }
+      });
+
+      langBtn.textContent = translations[currentLang].btn;
+    });
+  </script>
+</body>
+</html>
